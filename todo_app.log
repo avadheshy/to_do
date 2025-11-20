@@ -1,0 +1,15 @@
+INFO 2025-11-19 19:34:01,997 database Database initialized successfully
+INFO 2025-11-19 19:34:10,097 database Retrieved 0 tasks
+ERROR 2025-11-19 19:34:10,098 views Error rendering task list: tasks/task_list.html
+INFO 2025-11-19 19:37:59,043 database Database initialized successfully
+INFO 2025-11-19 19:38:05,098 database Retrieved 0 tasks
+INFO 2025-11-19 19:39:21,077 database Task created successfully with ID: 1
+INFO 2025-11-19 19:39:21,078 database Task 1 retrieved successfully
+INFO 2025-11-19 19:39:22,595 database Retrieved 1 tasks
+INFO 2025-11-20 16:21:57,130 database Database initialized successfully
+INFO 2025-11-20 16:22:26,797 database Database initialized successfully
+INFO 2025-11-20 16:22:34,858 database Database initialized successfully
+INFO 2025-11-20 16:22:38,859 database Retrieved 1 tasks
+INFO 2025-11-20 16:23:52,263 database Task created successfully with ID: 2
+INFO 2025-11-20 16:23:52,264 database Task 2 retrieved successfully
+INFO 2025-11-20 16:23:53,779 database Retrieved 2 tasks
